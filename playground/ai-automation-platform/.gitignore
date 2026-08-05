@@ -1,0 +1,7 @@
+node_modules/
+.next/
+dist-worker/
+.data/
+.env.local
+*.log
+.DS_Store
